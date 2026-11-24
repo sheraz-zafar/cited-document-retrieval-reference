@@ -1,0 +1,14 @@
+{
+  "name": "cited-document-retrieval-reference",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Independent extractive document retrieval reference with citations and abstention",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test retrieval.test.mjs",
+    "evaluate": "node evaluate.mjs"
+  }
+}
